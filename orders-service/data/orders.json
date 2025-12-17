@@ -1,0 +1,145 @@
+{
+  "user": {
+    "created_at": "2024-10-18T14:51:15.027Z",
+    "email": "ezequielram2012@hotmail.com",
+    "email_verified": true,
+    "identities": [
+      {
+        "connection": "Username-Password-Authentication",
+        "provider": "auth0",
+        "user_id": "671275e24bcaf0dc9c32b2af",
+        "isSocial": false
+      }
+    ],
+    "name": "ezequielram2012@hotmail.com",
+    "nickname": "ezequielram2012",
+    "picture": "https://s.gravatar.com/avatar/45433252adf32c40e245ae6d7e6fc8e5?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fez.png",
+    "updated_at": "2025-12-03T19:35:15.868Z",
+    "user_id": "auth0|671275e24bcaf0dc9c32b2af",
+    "user_metadata": {
+      "first_name": "Ezequiel",
+      "last_name": "Ramirez",
+      "gender": "Masculino",
+      "birthday": "1980-09-10T00:00:00",
+      "taxvat": "28280824",
+      "signup_flag": "false",
+      "taxvat_type": 246,
+      "crm_id": "f53ff9b2-454b-ee11-80e3-0050568bcea1",
+      "active_subs": 2,
+      "telephone_area": "011",
+      "telephone_number": "54547386"
+    },
+    "last_password_reset": "2025-10-23T19:35:52.938Z",
+    "last_ip": "186.139.84.105",
+    "last_login": "2025-12-03T19:35:15.868Z",
+    "logins_count": 27,
+    "blocked_for": [],
+    "guardian_authenticators": [],
+    "passkeys": []
+  },
+  "orders": [
+    {
+      "id": "1001-2024",
+      "date": "2024-06-01",
+      "client": {
+        "user_id": "auth0|671275e24bcaf0dc9c32b2af",
+        "name": "Ezequiel Ramirez",
+        "email": "ezequielram2012@hotmail.com",
+        "email_verified": true,
+        "nickname": "ezequielram2012",
+        "picture": "https://s.gravatar.com/avatar/45433252adf32c40e245ae6d7e6fc8e5?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fez.png",
+        "taxvat": "28280824",
+        "phone": "011-54547386"
+      },
+      "products": [
+        {
+          "id": 9001073,
+          "name": "Doña Paula- El turco - Don Manuel Villafañe - Gran Lurton - Santa Celina - Staphyle",
+          "description": "Selección premium de tintos para una cena especial.",
+          "category": "Vinos",
+          "price": 68387.5,
+          "quantity": 1
+        },
+        {
+          "id": 9000710,
+          "name": "Susana Balbo - Benegas",
+          "description": "Blend elegante, ideal para acompañar carnes y pastas.",
+          "category": "Vinos",
+          "price": 39966,
+          "quantity": 1
+        }
+      ],
+      "total": 108353.5,
+      "address": "Achala 1079, Hurlingham, Buenos Aires",
+      "phone": "011-54547386"
+    },
+    {
+      "id": "1002-2024",
+      "date": "2024-06-03",
+      "client": {
+        "user_id": "auth0|671275e24bcaf0dc9c32b2af",
+        "name": "Ezequiel Ramirez",
+        "email": "ezequielram2012@hotmail.com",
+        "email_verified": true,
+        "nickname": "ezequielram2012",
+        "picture": "https://s.gravatar.com/avatar/45433252adf32c40e245ae6d7e6fc8e5?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fez.png",
+        "taxvat": "28280824",
+        "phone": "011-54547386"
+      },
+      "products": [
+        {
+          "id": 9000909,
+          "name": "Via Blanca - La Florita - Carrascal x6",
+          "description": "Pack x6 perfecto para stockear la vinoteca en casa.",
+          "category": "Vinos",
+          "price": 113000,
+          "quantity": 1
+        },
+        {
+          "id": 9000814,
+          "name": "Aceite de Oliva Coraggio Blend 500ml",
+          "description": "Aceite suave y versátil para ensaladas y cocina diaria.",
+          "category": "Aceites",
+          "price": 21320,
+          "quantity": 2
+        }
+      ],
+      "total": 155640,
+      "address": "Achala 1079, Hurlingham, Buenos Aires"
+    },
+    {
+      "id": "1003-2024",
+      "date": "2024-06-05",
+      "client": {
+        "user_id": "auth0|671275e24bcaf0dc9c32b2af",
+        "name": "Ezequiel Ramirez",
+        "email": "ezequielram2012@hotmail.com",
+        "email_verified": true,
+        "nickname": "ezequielram2012",
+        "picture": "https://s.gravatar.com/avatar/45433252adf32c40e245ae6d7e6fc8e5?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fez.png",
+        "taxvat": "28280824",
+        "phone": "011-54547386"
+      },
+      "products": [
+        {
+          "id": 9000454,
+          "name": "Edición especial de Espumantes 2024",
+          "description": "Espumante fresco para brindar en cualquier ocasión.",
+          "category": "Vinos",
+          "price": 100359.6,
+          "quantity": 1
+        },
+        {
+          "id": 9000369,
+          "name": "Aceite Zuelo Suave x500cc",
+          "description": "Aceite ligero con notas frutadas, ideal para terminar platos.",
+          "category": "Aceites",
+          "price": 16400,
+          "quantity": 3
+        }
+      ],
+      "total": 149559.6,
+      "address": "Achala 1079, Hurlingham, Buenos Aires"
+    }
+  ]
+}

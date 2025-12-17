@@ -1,0 +1,122 @@
+[
+  {
+    "id": 9001073,
+    "name": "Doña Paula- El turco - Don Manuel Villafañe - Gran Lurton - Santa Celina - Staphyle",
+    "slug": "/tienda/vinos/donapaula-elturco-donmanuelvillafane-granlurton-santacelina-staphyle",
+    "category": "Vinos",
+    "price_public": 68387.5,
+    "price_members": 54710,
+    "price_original": 136775,
+    "discount": "50% OFF"
+  },
+  {
+    "id": 9000710,
+    "name": "Susana Balbo - Benegas",
+    "slug": "/tienda/vinos/susana-balbo-benegas",
+    "category": "Vinos",
+    "price_public": 39966,
+    "price_members": 31972.8,
+    "price_original": 66610,
+    "discount": "40% OFF"
+  },
+  {
+    "id": 9000909,
+    "name": "Via Blanca - La Florita - Carrascal x6",
+    "slug": "/tienda/vinos/viablanca-laflorita-carrascalx6",
+    "category": "Vinos",
+    "price_public": 113000,
+    "price_members": 90400,
+    "price_original": null,
+    "discount": null
+  },
+  {
+    "id": 9000454,
+    "name": "Edición especial de Espumantes 2024",
+    "slug": "/tienda/vinos/edicion-especial-deespumantes-2024",
+    "category": "Vinos",
+    "price_public": 100359.6,
+    "price_members": 80287.68,
+    "price_original": 167266,
+    "discount": "40% OFF"
+  },
+  {
+    "id": 9000882,
+    "name": "Carrascal - Serbal - Landelia - El Turco - Flor de Cardón - Bianchi",
+    "slug": "/tienda/vinos/carrascal-serbal-landelia-elturco-flordecardon-bianchi",
+    "category": "Vinos",
+    "price_public": 54032.5,
+    "price_members": 43226,
+    "price_original": 108065,
+    "discount": "50% OFF"
+  },
+  {
+    "id": 9000951,
+    "name": "Penedo Borges - El Turco - Gran Lurton - Salentein - Serbal - Susana Balbo",
+    "slug": "/tienda/vinos/penedoborges-elturco-granlurton-salentein-serbal-susanabalbo",
+    "category": "Vinos",
+    "price_public": 63600,
+    "price_members": 50880,
+    "price_original": 127200,
+    "discount": "50% OFF"
+  },
+  {
+    "id": 9000654,
+    "name": "Durigutti - Calle Constantini x4",
+    "slug": "/tienda/vinos/durigutti---calle-constantini-x4",
+    "category": "Vinos",
+    "price_public": 42120,
+    "price_members": 33696,
+    "price_original": 70200,
+    "discount": "40% OFF"
+  },
+  {
+    "id": 9000805,
+    "name": "Crios - Vis a Vis - Doña Paula - Ruca Malen",
+    "slug": "/tienda/vinos/crios--vis-a-vis-donapaula-ruca-malen",
+    "category": "Vinos",
+    "price_public": 41140.2,
+    "price_members": 32912.16,
+    "price_original": 68567,
+    "discount": "40% OFF"
+  },
+  {
+    "id": 9000814,
+    "name": "Aceite de Oliva Coraggio Blend 500ml",
+    "slug": "/tienda/aceites/aceite-de-oliva-coraggio-blend-500ml",
+    "category": "Aceites",
+    "price_public": 21320,
+    "price_members": 17056,
+    "price_original": null,
+    "discount": null
+  },
+  {
+    "id": 9000812,
+    "name": "Aceite de Oliva La guardería Extra virgen 500ml",
+    "slug": "/tienda/aceites/aceite-de-oliva-la-guarderia-extra-virgen-500ml",
+    "category": "Aceites",
+    "price_public": 19500,
+    "price_members": 15600,
+    "price_original": null,
+    "discount": null
+  },
+  {
+    "id": 9000369,
+    "name": "Aceite Zuelo Suave x500cc",
+    "slug": "/tienda/aceites/aceite-zuelo-suave-x500cc",
+    "category": "Aceites",
+    "price_public": 16400,
+    "price_members": 13120,
+    "price_original": null,
+    "discount": null
+  },
+  {
+    "id": 9000370,
+    "name": "Aceite Zuelo Intenso x500cc",
+    "slug": "/tienda/aceites/aceite-zuelo-intenso-x500cc",
+    "category": "Aceites",
+    "price_public": 16400,
+    "price_members": 13120,
+    "price_original": null,
+    "discount": null
+  }
+]
